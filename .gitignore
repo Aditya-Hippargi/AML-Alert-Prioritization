@@ -1,0 +1,51 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.Python
+build/
+dist/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Data (never commit raw or processed data) ---
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Model artifacts (allow small ones, ignore large) ---
+models/*.pkl
+models/*.joblib
+models/*.json
+models/*.ubj
+!models/.gitkeep
+
+# --- SHAP / large cached artifacts ---
+*.shap_values
+reports/figures/*.png
+!reports/figures/.gitkeep
+
+# --- Environment / secrets ---
+.env
+.env.*
+*.cfg.local
+kaggle.json
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
