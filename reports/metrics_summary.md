@@ -11,6 +11,20 @@ not overstating it as the real thing.
 
 ---
 
+## EDA (notebooks/01_eda.ipynb)
+
+| Metric | Value |
+|---|---|
+| Total transactions | 6,362,620 |
+| Fraudulent transactions | 8,213 |
+| Fraud rate | 0.1291% |
+| Fraud-eligible subset (TRANSFER + CASH_OUT only) | 2,770,409 (43.5% of all transactions) |
+| Origin balance fully wiped — fraud rows (within fraud-eligible subset) | 98% |
+| Origin balance fully wiped — legitimate rows (within fraud-eligible subset) | 43% |
+
+Fraud is confined entirely to `TRANSFER` and `CASH_OUT` transaction types — `CASH_IN`, `DEBIT`,
+and `PAYMENT` have zero fraud rows, confirmed by an assertion in the notebook.
+
 ## Model performance
 
 | Metric | Naive threshold (0.5) | Tuned threshold | Notes |
@@ -65,4 +79,4 @@ not overstating it as the real thing.
 
 ---
 
-*Last updated: [update this line each time you touch this file]*
+*Last updated: 2026-09-10 — added EDA numbers from notebooks/01_eda.ipynb*

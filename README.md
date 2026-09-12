@@ -1,8 +1,7 @@
 # AML Transaction Alert Prioritization System
 
 🚧 **In progress.** Target completion: September 15. This README will be filled in
-section by section as the build progresses — right now it's a scaffold so the repo
-doesn't look abandoned mid-build.
+section by section as the build progresses — right now it's a base template.
 
 ## Why this project
 
@@ -57,7 +56,7 @@ We're using **PaySim** (Lopez-Rojas, Elmir & Axelsson, 2016) — roughly 6.3M
 synthetic mobile money transactions, with fraud making up about 0.13% of rows,
 concentrated only in `TRANSFER` and `CASH_OUT` transaction types.
 
-Worth being upfront about: this is a **synthetic** dataset, simulated from
+This is a **synthetic** dataset, simulated from
 aggregated real transaction logs from an African mobile money provider, not raw
 bank data. That matters for how far we let ourselves generalize any claim in this
 README — we treat PaySim as a proof-of-concept environment for the *methodology*
